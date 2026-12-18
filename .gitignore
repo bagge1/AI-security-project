@@ -1,2 +1,4 @@
 datasets/*
 .venv/
+models/*
+traffic_sign_detector.pth
